@@ -1,0 +1,7 @@
+numpy==1.26.4
+scipy==1.12.0
+tqdm==4.66.2
+datasets==2.18.0
+sentence-transformers==2.7.0
+pot==0.9.3
+ripser==0.6.4
